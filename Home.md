@@ -3,7 +3,7 @@
 
 ## KEY RESOURCES 
 
-* [Sample Oregon Wildfire Checklist](http://bit.ly/ORWildfireChecklist) (Modified for Oregon from the fantastic FIRESafe Marin checklist
+* [Sample Oregon Wildfire Evacuation Checklist](http://bit.ly/ORWildfireChecklist) (Modified for Oregon from the fantastic FIRESafe Marin checklist
 * [Oregon Wildfire Resource Page - Alerts, Conditions, Evacuation Levels and More](https://wildfire.oregon.gov/)
 * [State of Oregon Fires and Hotspots Dashboard](https://bit.ly/ORWildfireMap)
 * [Open Red Cross Shelters](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/find-an-open-shelter.html)
